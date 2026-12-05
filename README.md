@@ -1,14 +1,14 @@
 # CSI5341 project: does MAL have anything to fix in small-data fine-tuning?
 
-**CSI5341 Computer Vision, University of Ottawa, Fall 2026. Group 16: Ali Aden Awil**
+**CSI5341 Computer Vision, University of Ottawa, Fall 2026. Ali Aden Awil**
 
-This repository is built on the official [DEIM code](https://github.com/Intellindust-AI-Lab/DEIM) (Apache 2.0) by Huang et al., *"DEIM: DETR with Improved Matching for Fast Convergence"*, CVPR 2025. Everything below the line further down is the original DEIM README. Our project code is listed in this section; all other files are unchanged DEIM code.
+This repository is built on the official [DEIM code](https://github.com/Intellindust-AI-Lab/DEIM) (Apache 2.0) by Huang et al., *"DEIM: DETR with Improved Matching for Fast Convergence"*, CVPR 2025. Everything below the line further down is the original DEIM README. My project code is listed in this section; all other files are unchanged DEIM code.
 
-**Question.** DEIM's Matchability-Aware Loss (MAL) is motivated by the claim that Dense O2O (mosaic + mixup) creates many low-quality matches. We test whether that still holds when a COCO-pretrained DEIM-N is fine-tuned on Oxford-IIIT Pet, using a 2×2 ablation of {VFL, MAL} × {Dense O2O off, on} plus an ImageNet-initialised reference run. The full formulation and decision rule are in [docs/experiment_design.md](docs/experiment_design.md).
+**Question.** DEIM's Matchability-Aware Loss (MAL) is motivated by the claim that Dense O2O (mosaic + mixup) creates many low-quality matches. I test whether that still holds when a COCO-pretrained DEIM-N is fine-tuned on Oxford-IIIT Pet, using a 2×2 ablation of {VFL, MAL} × {Dense O2O off, on} plus an ImageNet-initialised reference run. The full formulation and decision rule are in [docs/experiment_design.md](docs/experiment_design.md).
 
-### What we added or changed
+### What I added or changed
 
-**New files (ours)**
+**New files (mine)**
 
 | File | Purpose |
 |---|---|
